@@ -6,4 +6,7 @@ public class Calculadora11 {
 		 return a + b;
 		 }
 
+	public int restar(int a, int b) {
+		 return a - b;
+		 }
 }
