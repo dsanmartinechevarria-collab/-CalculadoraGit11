@@ -1,12 +1,11 @@
 package calculadora11;
-
+/**La clase es de operaciones matemáticas */
 public class Calculadora11 {
 	
 	public int sumar(int a, int b) {
 		 return a + b;
 		 }
 	
-
 	public int restar(int a, int b) {
 		 return a - b;
 		 }
